@@ -9,7 +9,14 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&size=25&duration=4000&pause=200&color=384C93&center=true&width=700&lines=My+name+is+Craig+Tucker.+;Last+week+was+my+birthday.+;My+grandma+gave+me+a+check+for+100+dollars.+;I+was+so+happy.+;But+then+4+boys+from+my+school+came+to+my+house;And+said+I+should+invest+in+becoming+a+Peruvian+flute+band.+;They+promised+they+would+double+my+money+in+one+afternoon.+;But+the+government+arrested+us+along+with+the+other+Peruvian+flute+bands.+;And+took+us+to+the+internment+camp+in+Miami.+;We+begged+to+go+home%2C+;But+instead+the+government+told+us+they+were+sending+us+to+Peru.+;And+so%2C+that+is+why+I'm+now+in+Peru.+;If+I+die%2C+;let+it+be+known+that+it+is+because+of;+4+guys+I+don't+even+like+from+my+school+lied+to+me;And+took+my+birthday+money.+" alt="Typing SVG" /></a>
 </p>
 
-<p align="center"><img src="https://github.com/user-attachments/assets/35f17a1e-9ce3-4c39-b091-64ab68a1ab27"  align="left" width="27%" /></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/fa99a027-3905-4277-bab4-d615127f33a4"  align="left" width="27%" /></p>
+<img src="https://github.com/user-attachments/assets/24fa847d-0e17-495e-8212-fbd0ff0bafae" width="40%" />⠀⠀ㅤ
+
+</p>
+
+<p align="left">
+  $${\color{#295F95} — Scotland }$$
+
 </p>
 
   
