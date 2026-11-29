@@ -12,9 +12,16 @@
 <p align="center"><img src="https://github.com/user-attachments/assets/fa99a027-3905-4277-bab4-d615127f33a4"  align="left" width="27%" /></p>
 
 <p align="left">
-  
+
+  $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
+  </br>
   $${\color{#9695DE} Hi ㅤthere. ㅤYou ㅤcan ㅤcall ㅤmeㅤ }$$ $${\color{#FFCCAF} Arthur ㅤor ㅤEngie. }$$
-  $${\color{#9695DE} I'm ㅤa ㅤCraig ㅤkinnieㅤ ★ ㅤ 19ㅤ years ㅤyoung }$$ 
+  $${\color{#9695DE} I'm ㅤa ㅤCraig ㅤkinnieㅤ ★ ㅤ 19ㅤ years ㅤyoung }$$
+  $${\color{#FFCCAF} Eric ㅤCartman ㅤand ㅤCreek ㅤfan. }$$
+  $${\color{#9695DE} I'm ㅤtaken ㅤ★  ㅤCurrently ㅤstudying ㅤinㅤ college }$$
+  $${\color{#FFCCAF} Huge ㅤmusicㅤ loverㅤ ★ ㅤHistory ㅤenthusiast }$$
+  </br>
+  $${\color{#9695DE} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 </p>
 
