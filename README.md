@@ -10,12 +10,9 @@
 </p>
 
 <p align="center"><img src="https://github.com/user-attachments/assets/fa99a027-3905-4277-bab4-d615127f33a4"  align="left" width="27%" /></p>
-<img src="https://github.com/user-attachments/assets/24fa847d-0e17-495e-8212-fbd0ff0bafae" width="40%" />⠀⠀ㅤ
-
-</p>
 
 <p align="left">
-  $${\color{#295F95} — Scotland }$$
+  $${\color{#9695DE}{\textrm{ test test }}}$$
 
 </p>
 
