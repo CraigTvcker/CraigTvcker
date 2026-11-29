@@ -12,7 +12,9 @@
 <p align="center"><img src="https://github.com/user-attachments/assets/fa99a027-3905-4277-bab4-d615127f33a4"  align="left" width="27%" /></p>
 
 <p align="left">
-  $${\color{#9695DE}{\textrm{ test test }}}$$
+  
+  ${\color{#9695DE}{\textrm{ Hi there. Thank you for taking your time to check out my profile. My name is }}}$
+  ${\color{#FFCCB0}{\textrm{ Arthur or Engine. }}}$
 
 </p>
 
