@@ -19,7 +19,6 @@
   $${\color{#FFCCAF} Eric ㅤCartman ㅤand ㅤCreek ㅤfan. }$$
   $${\color{#9695DE} I'm ㅤtaken ㅤ★  ㅤCurrently ㅤstudying ㅤinㅤ college }$$
   $${\color{#FFCCAF} Huge ㅤmusicㅤ loverㅤ ★ ㅤHistory ㅤenthusiast }$$
-  $${\color{#9695DE} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 </p>
 
