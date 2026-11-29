@@ -14,13 +14,11 @@
 <p align="left">
 
   $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
-  </br>
   $${\color{#9695DE} Hi ㅤthere. ㅤYou ㅤcan ㅤcall ㅤmeㅤ }$$ $${\color{#FFCCAF} Arthur ㅤor ㅤEngie. }$$
   $${\color{#9695DE} I'm ㅤa ㅤCraig ㅤkinnieㅤ ★ ㅤ 19ㅤ years ㅤyoung }$$
   $${\color{#FFCCAF} Eric ㅤCartman ㅤand ㅤCreek ㅤfan. }$$
   $${\color{#9695DE} I'm ㅤtaken ㅤ★  ㅤCurrently ㅤstudying ㅤinㅤ college }$$
   $${\color{#FFCCAF} Huge ㅤmusicㅤ loverㅤ ★ ㅤHistory ㅤenthusiast }$$
-  </br>
   $${\color{#9695DE} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
 
 </p>
