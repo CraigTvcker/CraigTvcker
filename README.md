@@ -13,8 +13,8 @@
 
 <p align="left">
   
-  ${\color{#9695DE}{\textrm{ Hi there. Thank you for taking your time to check out my profile. My name is }}}$
-  ${\color{#FFCCB0}{\textrm{ Arthur or Engine. }}}$
+  $${\color{#9695DE} Hi ㅤthere. ㅤYou ㅤcan ㅤcall ㅤmeㅤ }$$ $${\color{#FFCCAF} Arthur ㅤor ㅤEngie. }$$
+  $${\color{#9695DE} I'm ㅤa ㅤCraig ㅤkinnieㅤ ★ ㅤ 19ㅤ years ㅤyoung }$$ 
 
 </p>
 
