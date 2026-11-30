@@ -75,3 +75,25 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
 
   </div>
   
+</br>
+<p align="center">
+  <br>
+  <img src="https://github.com/user-attachments/assets/7f94eef7-cf2d-44fc-ad41-9bfe35eb865c" width="20%" />
+  <img src="https://github.com/user-attachments/assets/336b4012-1cb2-4344-81c2-52c0ca9122f6" width="20%" />
+  <img src="https://github.com/user-attachments/assets/5b176ac6-9590-4d0c-9c51-b799641b0a17" width="20%" />
+  </p>
+
+  <br>
+  <p align="center">
+  <td align="middle" valign="middle">
+ <b>♬  ◟  [ NOWㅤ PLAYING . . . ] </b>
+  <img src="https://github.com/user-attachments/assets/11b866bc-c814-43ce-a63e-7fd93158bc49" width="5%" />
+  <br> 
+</p>
+<p align="center">
+  
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=zzifjxbqm6nzapxa1c117cw3y&cover_image=true&theme=natemoo-re&show_offline=true&background_color=0c705b&interchange=false&profanity=false&hide_remaster=false&bar_color=2ed1a8&bar_color_cover=false">
+  </a>
+  <br>
+  ↻ ◁ II ▷ ↺ 1:35 ───ㅇ───── 3:47
