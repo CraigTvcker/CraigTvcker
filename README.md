@@ -42,14 +42,17 @@
 <summary>$\color{#5458B5}{\textsf{ㅤㅤㅤㅤㅤ DNIㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
   <div align="right">
-$${\color{#344876}Japanㅤ Cosplayersㅤ /ㅤ Kins ㅤ𓏵}$$
+$${\color{#D4BFD1} Pro ㅤ/ ㅤDarkshippers ㅤ𓏵}$$
     <br>
-$${\color{#506DA9}UK ㅤBrothers ㅤCosplayers ㅤ/ㅤ Kins ㅤ𓏵}$$
+$${\color{#D4BFD1} MAGAㅤSupporters ㅤ𓏵}$$
     <br>
-$${\color{#5C75A7}Portugal ㅤㅤCosplayers ㅤ/ㅤ Kinsㅤ 𓏵}$$
+$${\color{#D4BFD1} NeoNaz!sㅤ 𓏵}$$
     <br>
-$${\color{#6B7EA5} DOUBLES ㅤ𓏵}$$
+$${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
     <br> 
+    <a href="https://dni-criteria.carrd.co/" target="_blank">Basic DNI Criteria</a> 
+    $${\color{#D4BFD1} ㅤ𓏵}$$
+    <br>
   </div>
   </details>
 
