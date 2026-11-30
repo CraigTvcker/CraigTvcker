@@ -33,3 +33,5 @@
   <img src="https://github.com/user-attachments/assets/34778dd7-f89a-47db-b0b3-0a6edce7115d" width="30%" />
 
   </p>
+
+<p align="center"><img src="https://github.com/user-attachments/assets/dcbd30d3-5b66-43e4-8b51-7e9b537ba56b"  align="right" width="27%" /></p>
