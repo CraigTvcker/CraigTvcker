@@ -35,3 +35,36 @@
   </p>
 
 <p align="center"><img src="https://github.com/user-attachments/assets/dcbd30d3-5b66-43e4-8b51-7e9b537ba56b"  align="right" width="27%" /></p>
+<br>
+<br>
+<div align="center">
+  <details>
+<summary>$\color{#5458B5}{\textsf{ㅤㅤㅤㅤㅤ DNIㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
+  <div align="right">
+$${\color{#344876}Japanㅤ Cosplayersㅤ /ㅤ Kins ㅤ𓏵}$$
+    <br>
+$${\color{#506DA9}UK ㅤBrothers ㅤCosplayers ㅤ/ㅤ Kins ㅤ𓏵}$$
+    <br>
+$${\color{#5C75A7}Portugal ㅤㅤCosplayers ㅤ/ㅤ Kinsㅤ 𓏵}$$
+    <br>
+$${\color{#6B7EA5} DOUBLES ㅤ𓏵}$$
+    <br> 
+  </div>
+  </details>
+
+  <details>
+<summary>$\color{#9695DE}{\textsf{ㅤㅤㅤㅤㅤ BYIㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
+  <div align="right">
+$${\color{#344876}Japanㅤ Cosplayersㅤ /ㅤ Kins ㅤ𓏵}$$
+    <br>
+$${\color{#506DA9}UK ㅤBrothers ㅤCosplayers ㅤ/ㅤ Kins ㅤ𓏵}$$
+    <br>
+$${\color{#5C75A7}Portugal ㅤㅤCosplayers ㅤ/ㅤ Kinsㅤ 𓏵}$$
+    <br>
+$${\color{#6B7EA5} DOUBLES ㅤ𓏵}$$
+    <br> 
+  </div>
+  </details>
+  
