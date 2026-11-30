@@ -87,7 +87,7 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
   <p align="center">
   <td align="middle" valign="middle">
  <b>♬  ◟  [ NOWㅤ PLAYING . . . ] </b>
-  <img src="https://github.com/user-attachments/assets/11b866bc-c814-43ce-a63e-7fd93158bc49" width="5%" />
+  <img src="https://github.com/user-attachments/assets/f2a89934-f1dc-47d8-89df-7aefe12ee412" width="5%" />
   <br> 
 </p>
 <p align="center">
