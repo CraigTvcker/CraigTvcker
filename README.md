@@ -23,5 +23,6 @@
 </p>
 
   
- <tr>
- <td>
+</br>
+<p alight="center">
+<img src="https://github.com/user-attachments/assets/898965d9-c642-4004-b80f-0fb0eb053b21" width="20%" />⠀⠀ㅤ
