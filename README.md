@@ -114,6 +114,8 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
   <br>
   ↻ ◁ II ▷ ↺ 1:35 ───ㅇ───── 3:47
 
+<br>
+<br>
   <p align="center">
 <img src="https://github.com/user-attachments/assets/ef5ccefb-a243-4a86-9237-d04507794b67" width="100%" />
 </p>
