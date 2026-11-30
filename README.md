@@ -64,7 +64,7 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
 <summary>$\color{#9695DE}{\textsf{ㅤㅤㅤㅤㅤ BYIㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
   <div align="center">
-    I DO NOT do ship roleplays. Keep in mind that I am an adult and taken. I'm mostly sitting with my friends/family. I hate toilet humour. I'm AFK or offtab 90% of the time so whisper if you'd like to interact. Please ask for permission if you'd like to cuddle.
+    I DO NOT do ship roleplays. Keep in mind that I am an adult and taken. I'm mostly sitting with my friends/family. I hate toilet humour. I'm AFK or offtab 90% of the time so whisper if you'd like to interact. Please ask for permission if you'd like to cuddle. DO NOT ever include me in drama. If I happen to interact with someone problematic, please tell me immediately. There is a big possibility that I had no idea. I don't have time nor the energy to deal with petty Pony Town drama.
     <br> 
   </div>
   </details>
@@ -113,3 +113,7 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
   </a>
   <br>
   ↻ ◁ II ▷ ↺ 1:35 ───ㅇ───── 3:47
+
+  <p align="center">
+<img src="https://github.com/user-attachments/assets/ef5ccefb-a243-4a86-9237-d04507794b67" width="100%" />
+</p>
