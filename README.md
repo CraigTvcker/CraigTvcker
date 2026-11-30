@@ -83,11 +83,27 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
   <img src="https://github.com/user-attachments/assets/5b176ac6-9590-4d0c-9c51-b799641b0a17" width="20%" />
   </p>
 
+<br>
+<div align="center">
+  
+  <details>
+<summary>$\color{#9695DE}{\textsf{ㅤㅤㅤㅤㅤ★ My South Park Skinsㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
+  <div align="center">
+    <img src="https://github.com/user-attachments/assets/95c947b5-326e-4ee4-bd6c-6ea9c30af9b3" width="13%" />
+    <img src="https://github.com/user-attachments/assets/9e3874dd-ea60-48f5-ad99-59fe96fe746e" width="15%" />
+    <img src="https://github.com/user-attachments/assets/7246b7aa-ac4e-4f11-ab6a-c0752f531e6c" width="15%" />
+    <br> 
+  </div>
+  </details>
+</div>
+  
+<br>
   <br>
   <p align="center">
   <td align="middle" valign="middle">
  <b>♬  ◟  [ NOWㅤ PLAYING . . . ] </b>
-  <img src="https://github.com/user-attachments/assets/f2a89934-f1dc-47d8-89df-7aefe12ee412" width="5%" />
+  <img src="https://github.com/user-attachments/assets/a893f587-b51b-4246-884a-e2cc5c305658" width="5%" />
   <br> 
 </p>
 <p align="center">
