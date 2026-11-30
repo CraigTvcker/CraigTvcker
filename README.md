@@ -22,7 +22,14 @@
 
 </p>
 
-  
+
+  </br>
+  <br>
 </br>
-<p alight="center">
-<img src="https://github.com/user-attachments/assets/898965d9-c642-4004-b80f-0fb0eb053b21" width="20%" />⠀⠀ㅤ
+<p align="center">
+  <br>
+  <img src="https://github.com/user-attachments/assets/898965d9-c642-4004-b80f-0fb0eb053b21" width="30%" />
+  <img src="https://github.com/user-attachments/assets/420feac9-1671-4eb6-b8e1-25a36dc30ff7" width="30%" />
+  <img src="https://github.com/user-attachments/assets/34778dd7-f89a-47db-b0b3-0a6edce7115d" width="30%" />
+
+  </p>
