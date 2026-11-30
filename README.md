@@ -38,6 +38,10 @@
 <br>
 <br>
 <div align="center">
+  
+  $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
+
+  <br>
   <details>
 <summary>$\color{#5458B5}{\textsf{ㅤㅤㅤㅤㅤ DNIㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
@@ -59,9 +63,15 @@ $${\color{#D4BFD1} Pro-isreal ㅤ𓏵}$$
   <details>
 <summary>$\color{#9695DE}{\textsf{ㅤㅤㅤㅤㅤ BYIㅤ.ᐟ.ᐟㅤㅤㅤㅤㅤ}}$</summary>
     <br>
-  <div align="right">
-    I DO NOT do ship roleplays. Keep in mind that I am an adult and taken.
+  <div align="center">
+    I DO NOT do ship roleplays. Keep in mind that I am an adult and taken. I'm mostly sitting with my friends/family. I hate toilet humour. I'm AFK or offtab 90% of the time so whisper if you'd like to interact. Please ask for permission if you'd like to cuddle.
     <br> 
   </div>
   </details>
+
+<br>
+
+  $${\color{#FFCCAF} ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ }$$
+
+  </div>
   
