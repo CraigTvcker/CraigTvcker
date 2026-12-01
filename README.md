@@ -18,7 +18,7 @@
   $${\color{#9695DE} I'm ㅤa ㅤCraig ㅤkinnieㅤ ★ ㅤ 19ㅤ years ㅤyoung }$$
   $${\color{#FFCCAF} Eric ㅤCartman ㅤand ㅤCreek ㅤfan. }$$
   $${\color{#9695DE} I'm ㅤtaken ㅤ★  ㅤCurrently ㅤstudying ㅤinㅤ college }$$
-  $${\color{#FFCCAF} Huge ㅤmusicㅤ loverㅤ ★ ㅤHistory ㅤenthusiast }$$
+  $${\color{#FFCCAF} Astronomy ㅤFanㅤ ★ ㅤHistory ㅤenthusiast }$$
 
 </p>
 
