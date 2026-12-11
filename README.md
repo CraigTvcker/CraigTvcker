@@ -15,6 +15,9 @@
   <br>
   <img src="https://github.com/user-attachments/assets/92002f45-ff92-4d90-a05e-7f707a9f9e44" width="2%" />
     Pony Town's 𝘾𝙍𝘼𝙄𝙂 𝙏𝙐𝘾𝙆𝙀𝙍 at <a href="https://github.com/pts-r0ttingeyes" target="_blank">Pony Town's R0tting Eyes</a> 
+  <br>
+  <img src="https://github.com/user-attachments/assets/92002f45-ff92-4d90-a05e-7f707a9f9e44" width="2%" />
+    Pony Town's 𝘾𝙍𝘼𝙄𝙂 𝙏𝙐𝘾𝙆𝙀𝙍 at <a href="https://github.com/marvelous-pt" target="_blank">Marvelous Town</a> 
 </p>
 
 <br>
