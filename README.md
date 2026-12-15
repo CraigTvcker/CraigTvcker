@@ -10,6 +10,10 @@
 </p>
 <br>
 <p align="center">
+
+  <details>
+<summary>$\color{#9695DE}{\textsf{ㅤㅤㅤㅤㅤ cool.ㅤㅤㅤㅤㅤ}}$</summary>
+    <br>
 <img src="https://github.com/user-attachments/assets/92002f45-ff92-4d90-a05e-7f707a9f9e44" width="2%" />
     Pony Town's 𝘾𝙍𝘼𝙄𝙂 𝙏𝙐𝘾𝙆𝙀𝙍 at <a href="https://github.com/pt-fandom" target="_blank">Pony Town's Fandoms</a> 
   <br>
@@ -28,7 +32,7 @@
   <img src="https://github.com/user-attachments/assets/92002f45-ff92-4d90-a05e-7f707a9f9e44" width="2%" />
     Pony Town's 𝘾𝙍𝘼𝙄𝙂 𝙏𝙐𝘾𝙆𝙀𝙍 at <a href="https://github.com/Bunny-town" target="_blank">Bunny Town</a>
 </p>
-
+  </details>
 <br>
 <br>
 <p align="center"><img src="https://github.com/user-attachments/assets/fa99a027-3905-4277-bab4-d615127f33a4"  align="left" width="30%" /></p>
